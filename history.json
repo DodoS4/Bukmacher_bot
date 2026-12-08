@@ -49365,5 +49365,57 @@
         "profit": -125.0,
         "status": "LOSS",
         "score": "1:1"
+    },
+    {
+        "id": "87f25622dfe85003e75251c017542c00",
+        "home": "Alverca",
+        "away": "Moreirense FC",
+        "outcome": "Moreirense FC",
+        "odds": 4.4,
+        "stake": 125.0,
+        "sport": "soccer_portugal_primeira_liga",
+        "time": "2026-12-07T20:15:00Z",
+        "profit": -125.0,
+        "status": "LOSS",
+        "score": "4:2"
+    },
+    {
+        "id": "c45695f1811358f446d3279241687219",
+        "home": "New York Islanders",
+        "away": "Colorado Avalanche",
+        "outcome": "New York Islanders",
+        "odds": 3.0,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-07T18:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "1:2"
+    },
+    {
+        "id": "ff0a8c2b49b00276753ddd05aeb56f7e",
+        "home": "Tampa Bay Lightning",
+        "away": "Columbus Blue Jackets",
+        "outcome": "Columbus Blue Jackets",
+        "odds": 3.2,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-08T00:10:00Z",
+        "profit": 1100.0,
+        "status": "WIN",
+        "score": "2:3"
+    },
+    {
+        "id": "9d93c623423eec36efdac5ce24a6d018",
+        "home": "New York Rangers",
+        "away": "New Jersey Devils",
+        "outcome": "New York Rangers",
+        "odds": 3.15,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-08T00:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "2:9"
     }
 ]
