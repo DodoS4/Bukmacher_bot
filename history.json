@@ -51354,5 +51354,57 @@
         "profit": -125.0,
         "status": "LOSS",
         "score": "3:1"
+    },
+    {
+        "id": "bd20d3f4bacbceffcebb8afae3e454b3",
+        "home": "Colorado Avalanche",
+        "away": "Utah Mammoth",
+        "outcome": "Utah Mammoth",
+        "odds": 3.2,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-15T02:10:00Z",
+        "profit": 1100.0,
+        "status": "WIN",
+        "score": "2:3"
+    },
+    {
+        "id": "7ba233f382e63016355e276684b26426",
+        "home": "San Jose Sharks",
+        "away": "Vancouver Canucks",
+        "outcome": "Vancouver Canucks",
+        "odds": 3.85,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-15T03:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "5:2"
+    },
+    {
+        "id": "604c77befce2ad3d059baeb4e53a3f6a",
+        "home": "Columbus Blue Jackets",
+        "away": "Carolina Hurricanes",
+        "outcome": "Columbus Blue Jackets",
+        "odds": 4.4,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-16T00:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "2:8"
+    },
+    {
+        "id": "163f3d9c74e7bf5c3fdb08bbd93ce315",
+        "home": "New Jersey Devils",
+        "away": "New York Rangers",
+        "outcome": "New York Rangers",
+        "odds": 3.9,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-16T00:10:00Z",
+        "profit": 1450.0,
+        "status": "WIN",
+        "score": "2:3"
     }
 ]
