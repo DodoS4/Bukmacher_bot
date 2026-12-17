@@ -51588,5 +51588,44 @@
         "profit": -125.0,
         "status": "LOSS",
         "score": "1:0"
+    },
+    {
+        "id": "eca1b2343384636713f0f0e21860024e",
+        "home": "Philadelphia Flyers",
+        "away": "New York Rangers",
+        "outcome": "New York Rangers",
+        "odds": 3.1,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-17T00:40:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "4:2"
+    },
+    {
+        "id": "7271b9962406c9e10dd72674d962e942",
+        "home": "Colorado Avalanche",
+        "away": "New York Islanders",
+        "outcome": "New York Islanders",
+        "odds": 4.3,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-17T02:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "5:3"
+    },
+    {
+        "id": "8c681e403be2a64a5d683474c05c3487",
+        "home": "Vegas Golden Knights",
+        "away": "San Jose Sharks",
+        "outcome": "San Jose Sharks",
+        "odds": 4.1,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-17T03:10:00Z",
+        "profit": 1550.0,
+        "status": "WIN",
+        "score": "3:4"
     }
 ]

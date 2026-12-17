@@ -14280,36 +14280,6 @@
         "time": "2026-12-16T16:30:00Z"
     },
     {
-        "id": "eca1b2343384636713f0f0e21860024e",
-        "home": "Philadelphia Flyers",
-        "away": "New York Rangers",
-        "outcome": "New York Rangers",
-        "odds": 3.1,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2026-12-17T00:40:00Z"
-    },
-    {
-        "id": "7271b9962406c9e10dd72674d962e942",
-        "home": "Colorado Avalanche",
-        "away": "New York Islanders",
-        "outcome": "New York Islanders",
-        "odds": 4.3,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2026-12-17T02:10:00Z"
-    },
-    {
-        "id": "8c681e403be2a64a5d683474c05c3487",
-        "home": "Vegas Golden Knights",
-        "away": "San Jose Sharks",
-        "outcome": "San Jose Sharks",
-        "odds": 4.1,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2026-12-17T03:10:00Z"
-    },
-    {
         "id": "3d0a26b4a47f5d775f8aa6e799f293a9",
         "home": "HV71",
         "away": "Bryn\u00e4s IF",
@@ -14668,5 +14638,105 @@
         "stake": 125.0,
         "sport": "soccer_efl_champ",
         "time": "2026-12-18T20:00:00Z"
+    },
+    {
+        "id": "eb7eb43a7b93d8de72f50a29c20dbcf9",
+        "home": "Belleville Senators",
+        "away": "Utica Comets",
+        "outcome": "Utica Comets",
+        "odds": 2.14,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T00:00:00Z"
+    },
+    {
+        "id": "4c1c10b16f55fae453d991fa2b91eb98",
+        "home": "Cleveland Monsters",
+        "away": "Syracuse Crunch",
+        "outcome": "Cleveland Monsters",
+        "odds": 2.64,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T00:00:00Z"
+    },
+    {
+        "id": "979dbf664219ee6c80b8e5e468e0a8fc",
+        "home": "Rochester Americans",
+        "away": "Toronto Marlies",
+        "outcome": "Toronto Marlies",
+        "odds": 2.43,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T00:05:00Z"
+    },
+    {
+        "id": "d63bdaaa8fc19d703255b3647877c413",
+        "home": "Calgary Wranglers",
+        "away": "Abbotsford Canucks",
+        "outcome": "Abbotsford Canucks",
+        "odds": 3.1,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T01:00:00Z"
+    },
+    {
+        "id": "84f6e21dd6e14958b394664fa55aadc4",
+        "home": "Texas Stars",
+        "away": "Chicago Wolves",
+        "outcome": "Chicago Wolves",
+        "odds": 2.43,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T01:00:00Z"
+    },
+    {
+        "id": "c54523482353b4a3e339213f19e3e895",
+        "home": "Iowa Wild",
+        "away": "Lehigh Valley Phantoms",
+        "outcome": "Lehigh Valley Phantoms",
+        "odds": 2.55,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T01:00:00Z"
+    },
+    {
+        "id": "1a5fba45b3e19a0a06483264594c4bad",
+        "home": "Bakersfield Condors",
+        "away": "San Jose Barracuda",
+        "outcome": "Bakersfield Condors",
+        "odds": 3.44,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-19T03:10:00Z"
+    },
+    {
+        "id": "fc73f0c76cc7c7d2a4c371486578dddd",
+        "home": "Brentford",
+        "away": "Newcastle United",
+        "outcome": "Newcastle United",
+        "odds": 3.9,
+        "stake": 125.0,
+        "sport": "soccer_epl",
+        "time": "2026-12-19T12:30:00Z"
+    },
+    {
+        "id": "d1f98c3fc3a70c5b287e38df88abfb23",
+        "home": "Amed SK",
+        "away": "Goztepe",
+        "outcome": "Amed SK",
+        "odds": 2.32,
+        "stake": 125.0,
+        "sport": "soccer_turkey_super_league",
+        "time": "2026-12-18T17:00:00Z"
+    },
+    {
+        "id": "b2f32707c4c710e7e6990083eb43f6c4",
+        "home": "Birmingham City",
+        "away": "West Ham United",
+        "outcome": "Birmingham City",
+        "odds": 3.0,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-19T12:30:00Z"
     }
 ]
