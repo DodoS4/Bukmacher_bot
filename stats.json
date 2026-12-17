@@ -1,11 +1,11 @@
 {
     "bankroll": 143800.31,
     "zysk_total": 138800.31,
-    "zysk_24h": 2500.0,
+    "zysk_24h": 550.0,
     "obrot": 1193702.5,
     "yield": 11.63,
-    "last_sync": "17.12.2026 13:59",
-    "upcoming_val": 1464,
+    "last_sync": "17.12.2026 19:31",
+    "upcoming_val": 1474,
     "history_graph": [
         130178.31,
         130053.31,
