@@ -51523,5 +51523,70 @@
         "profit": 875.0,
         "status": "WIN",
         "score": "1:3"
+    },
+    {
+        "id": "aed9f075468f35e1ef00679cb520e92f",
+        "home": "Nybro Vikings IF",
+        "away": "AIK",
+        "outcome": "Nybro Vikings IF",
+        "odds": 4.1,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-16T18:00:00Z",
+        "profit": 1550.0,
+        "status": "WIN",
+        "score": "6:5"
+    },
+    {
+        "id": "8fd59e575f3a604723540b7fbc070df2",
+        "home": "\u00d6stersunds IK",
+        "away": "Almtuna IS",
+        "outcome": "Almtuna IS",
+        "odds": 4.05,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-16T18:00:00Z",
+        "profit": 1525.0,
+        "status": "WIN",
+        "score": "2:5"
+    },
+    {
+        "id": "4b941de28de2ff226da9d8dfdd815755",
+        "home": "BIK Karlskoga",
+        "away": "IK Oskarshamn",
+        "outcome": "BIK Karlskoga",
+        "odds": 2.25,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-16T18:00:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "2:5"
+    },
+    {
+        "id": "da29935feef48a17689ff904e07cb144",
+        "home": "Modo Hockey",
+        "away": "Vimmerby HC",
+        "outcome": "Vimmerby HC",
+        "odds": 4.2,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-16T18:00:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "3:2"
+    },
+    {
+        "id": "9048f063907ae1419d234874d8a3c76c",
+        "home": "Jagiellonia Bia\u0142ystok",
+        "away": "Pogo\u0144 Szczecin",
+        "outcome": "Pogo\u0144 Szczecin",
+        "odds": 3.85,
+        "stake": 125.0,
+        "sport": "soccer_poland_ekstraklasa",
+        "time": "2026-12-16T19:00:00Z",
+        "profit": -125.0,
+        "status": "LOSS",
+        "score": "1:0"
     }
 ]
