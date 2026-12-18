@@ -51822,5 +51822,44 @@
         "profit": -125.0,
         "status": "LOSS",
         "score": "1:1"
+    },
+    {
+        "id": "a59c135ff20f24b122d68dc19653f8b5",
+        "home": "Frosinone",
+        "away": "Lazio",
+        "outcome": "Frosinone",
+        "odds": 3.05,
+        "stake": 400.0,
+        "sport": "soccer_italy_serie_a",
+        "time": "2026-12-18T17:30:00Z",
+        "profit": -400.0,
+        "status": "LOSS",
+        "score": "2:6"
+    },
+    {
+        "id": "f85eb2bed6440c0333a9a697c99fbb75",
+        "home": "IK Oskarshamn",
+        "away": "Leksands IF",
+        "outcome": "IK Oskarshamn",
+        "odds": 2.63,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-18T17:00:00Z",
+        "profit": 815.0,
+        "status": "WIN",
+        "score": "6:0"
+    },
+    {
+        "id": "d1f98c3fc3a70c5b287e38df88abfb23",
+        "home": "Amed SK",
+        "away": "Goztepe",
+        "outcome": "Amed SK",
+        "odds": 2.32,
+        "stake": 125.0,
+        "sport": "soccer_turkey_super_league",
+        "time": "2026-12-18T17:00:00Z",
+        "profit": 165.0,
+        "status": "WIN",
+        "score": "3:0"
     }
 ]

@@ -14330,26 +14330,6 @@
         "time": "2026-12-18T16:30:00Z"
     },
     {
-        "id": "a59c135ff20f24b122d68dc19653f8b5",
-        "home": "Frosinone",
-        "away": "Lazio",
-        "outcome": "Frosinone",
-        "odds": 3.05,
-        "stake": 400.0,
-        "sport": "soccer_italy_serie_a",
-        "time": "2026-12-18T17:30:00Z"
-    },
-    {
-        "id": "f85eb2bed6440c0333a9a697c99fbb75",
-        "home": "IK Oskarshamn",
-        "away": "Leksands IF",
-        "outcome": "IK Oskarshamn",
-        "odds": 2.63,
-        "stake": 500.0,
-        "sport": "icehockey_sweden_allsvenskan",
-        "time": "2026-12-18T17:00:00Z"
-    },
-    {
         "id": "5f9a0ef498544f8a034606a19afefdd5",
         "home": "Modo Hockey",
         "away": "BIK Karlskoga",
@@ -14568,16 +14548,6 @@
         "stake": 125.0,
         "sport": "soccer_epl",
         "time": "2026-12-19T12:30:00Z"
-    },
-    {
-        "id": "d1f98c3fc3a70c5b287e38df88abfb23",
-        "home": "Amed SK",
-        "away": "Goztepe",
-        "outcome": "Amed SK",
-        "odds": 2.32,
-        "stake": 125.0,
-        "sport": "soccer_turkey_super_league",
-        "time": "2026-12-18T17:00:00Z"
     },
     {
         "id": "b2f32707c4c710e7e6990083eb43f6c4",
@@ -15108,5 +15078,345 @@
         "stake": 125.0,
         "sport": "soccer_efl_champ",
         "time": "2026-12-19T12:30:00Z"
+    },
+    {
+        "id": "36f0ad5c84d6bfd5e5d882cdab878c43",
+        "home": "New Jersey Devils",
+        "away": "Boston Bruins",
+        "outcome": "Boston Bruins",
+        "odds": 3.7,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-19T17:10:00Z"
+    },
+    {
+        "id": "a4a55417717b7089683e992491c27877",
+        "home": "Florida Panthers",
+        "away": "Calgary Flames",
+        "outcome": "Calgary Flames",
+        "odds": 4.1,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-19T18:10:00Z"
+    },
+    {
+        "id": "0610068b49061396b19528ef8d03a7f7",
+        "home": "Edmonton Oilers",
+        "away": "Utah Mammoth",
+        "outcome": "Utah Mammoth",
+        "odds": 2.85,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-19T20:40:00Z"
+    },
+    {
+        "id": "2a96bfba1ace40135964bb5556365fd4",
+        "home": "Minnesota Wild",
+        "away": "Montr\u00e9al Canadiens",
+        "outcome": "Montr\u00e9al Canadiens",
+        "odds": 2.96,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-20T00:00:00Z"
+    },
+    {
+        "id": "8b5e0f0f038018d3a7fa55c2e4ec1227",
+        "home": "Columbus Blue Jackets",
+        "away": "Los Angeles Kings",
+        "outcome": "Los Angeles Kings",
+        "odds": 2.6,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-20T00:10:00Z"
+    },
+    {
+        "id": "2718c7abe48af87a32158f117d72fc5f",
+        "home": "Winnipeg Jets",
+        "away": "Dallas Stars",
+        "outcome": "Winnipeg Jets",
+        "odds": 2.97,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-20T00:10:00Z"
+    },
+    {
+        "id": "8cd25497e7db938f5eb7557c5a4bcb10",
+        "home": "Washington Capitals",
+        "away": "St Louis Blues",
+        "outcome": "St Louis Blues",
+        "odds": 3.25,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-20T00:10:00Z"
+    },
+    {
+        "id": "ba7995c240b676a7ac8ac4db60d3b397",
+        "home": "Toronto Maple Leafs",
+        "away": "Tampa Bay Lightning",
+        "outcome": "Toronto Maple Leafs",
+        "odds": 2.87,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-20T00:10:00Z"
+    },
+    {
+        "id": "f804559f7a84c9dfcf69df29367704eb",
+        "home": "Vancouver Canucks",
+        "away": "San Jose Sharks",
+        "outcome": "Vancouver Canucks",
+        "odds": 3.2,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-20T03:10:00Z"
+    },
+    {
+        "id": "d2ced11d147128c5e0ab79efea785b5a",
+        "home": "HPK",
+        "away": "HIFK",
+        "outcome": "HIFK",
+        "odds": 2.97,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "b952119b96bc025c71dea96d818e4986",
+        "home": "Lukko",
+        "away": "Ilves",
+        "outcome": "Lukko",
+        "odds": 2.41,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "9fceeb4ab0f7fac7a99bf2d9108cd291",
+        "home": "KalPa",
+        "away": "Tappara",
+        "outcome": "Tappara",
+        "odds": 2.8,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "6954e2d43375e0fa08bf6688da38edfb",
+        "home": "\u00c4ss\u00e4t",
+        "away": "Kiekko-Espoo",
+        "outcome": "\u00c4ss\u00e4t",
+        "odds": 2.27,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "1d8bece0bbfa2c61571a1974dc15e049",
+        "home": "KooKoo",
+        "away": "Pelicans",
+        "outcome": "KooKoo",
+        "odds": 2.77,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "c786ec7cb823704f8cc487b1e87183a0",
+        "home": "Pyry",
+        "away": "Hermes",
+        "outcome": "Hermes",
+        "odds": 2.64,
+        "stake": 250.0,
+        "sport": "icehockey_mestis",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "f5a5175ea7fbbc9b768499ac16efbccc",
+        "home": "Kiekko-Vantaa",
+        "away": "Ketter\u00e4",
+        "outcome": "Ketter\u00e4",
+        "odds": 3.93,
+        "stake": 250.0,
+        "sport": "icehockey_mestis",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "50f118aad85d22543c625f5c956acc26",
+        "home": "RoKi",
+        "away": "TUTO Hockey",
+        "outcome": "RoKi",
+        "odds": 2.63,
+        "stake": 250.0,
+        "sport": "icehockey_mestis",
+        "time": "2026-12-19T15:00:00Z"
+    },
+    {
+        "id": "ee0009f28c6f14f1b2a19ced97417757",
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "outcome": "VfB Stuttgart",
+        "odds": 3.75,
+        "stake": 400.0,
+        "sport": "soccer_germany_bundesliga",
+        "time": "2026-12-20T14:30:00Z"
+    },
+    {
+        "id": "2e239394231e332cde58e71075761dab",
+        "home": "Union Berlin",
+        "away": "TSG Hoffenheim",
+        "outcome": "Union Berlin",
+        "odds": 4.1,
+        "stake": 400.0,
+        "sport": "soccer_germany_bundesliga",
+        "time": "2026-12-20T16:30:00Z"
+    },
+    {
+        "id": "005d267794d4bac59dfb8b4e7231c828",
+        "home": "FC Schalke 04",
+        "away": "Borussia Monchengladbach",
+        "outcome": "Borussia Monchengladbach",
+        "odds": 3.23,
+        "stake": 400.0,
+        "sport": "soccer_germany_bundesliga",
+        "time": "2026-12-20T18:30:00Z"
+    },
+    {
+        "id": "e00b62b544ba4129ded230c9b0070d16",
+        "home": "Torino",
+        "away": "Cagliari",
+        "outcome": "Cagliari",
+        "odds": 4.4,
+        "stake": 400.0,
+        "sport": "soccer_italy_serie_a",
+        "time": "2026-12-20T14:00:00Z"
+    },
+    {
+        "id": "3696f180e157affafd42bcf81e2e1f5f",
+        "home": "Venezia",
+        "away": "Monza",
+        "outcome": "Venezia",
+        "odds": 2.44,
+        "stake": 400.0,
+        "sport": "soccer_italy_serie_a",
+        "time": "2026-12-20T14:00:00Z"
+    },
+    {
+        "id": "2876473402d898662157c4c2fbf7a033",
+        "home": "Genoa",
+        "away": "Udinese",
+        "outcome": "Udinese",
+        "odds": 3.7,
+        "stake": 400.0,
+        "sport": "soccer_italy_serie_a",
+        "time": "2026-12-20T17:00:00Z"
+    },
+    {
+        "id": "26db0f34cd9185b4ee432fa46b96cbcb",
+        "home": "Celta Vigo",
+        "away": "Atl\u00e9tico Madrid",
+        "outcome": "Celta Vigo",
+        "odds": 4.25,
+        "stake": 125.0,
+        "sport": "soccer_spain_la_liga",
+        "time": "2026-12-20T15:15:00Z"
+    },
+    {
+        "id": "ce674cd40905622e485f4f077a734c84",
+        "home": "Nacional",
+        "away": "Moreirense FC",
+        "outcome": "Nacional",
+        "odds": 2.7,
+        "stake": 125.0,
+        "sport": "soccer_portugal_primeira_liga",
+        "time": "2026-12-20T15:30:00Z"
+    },
+    {
+        "id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+        "home": "CF Estrela",
+        "away": "CS Maritimo",
+        "outcome": "CS Maritimo",
+        "odds": 4.0,
+        "stake": 125.0,
+        "sport": "soccer_portugal_primeira_liga",
+        "time": "2026-12-20T18:00:00Z"
+    },
+    {
+        "id": "17eac1300540c6ee370a04dc0f45d6e0",
+        "home": "FC Utrecht",
+        "away": "Heerenveen",
+        "outcome": "FC Utrecht",
+        "odds": 3.15,
+        "stake": 125.0,
+        "sport": "soccer_netherlands_eredivisie",
+        "time": "2026-12-19T20:00:00Z"
+    },
+    {
+        "id": "cfdbc40962627b9044756e16a0cc7bb0",
+        "home": "Samsunspor",
+        "away": "Gazi\u015fehir Gaziantep",
+        "outcome": "Gazi\u015fehir Gaziantep",
+        "odds": 3.7,
+        "stake": 125.0,
+        "sport": "soccer_turkey_super_league",
+        "time": "2026-12-20T13:00:00Z"
+    },
+    {
+        "id": "14ae68bd710391eadfb3b79640bfd3c5",
+        "home": "Union Saint-Gilloise",
+        "away": "Club Brugge",
+        "outcome": "Union Saint-Gilloise",
+        "odds": 2.3,
+        "stake": 250.0,
+        "sport": "soccer_belgium_first_div",
+        "time": "2026-12-20T17:30:00Z"
+    },
+    {
+        "id": "ee7b5dfe96f21f199ef99fdf31d4ebf8",
+        "home": "Westerlo",
+        "away": "Gent",
+        "outcome": "Westerlo",
+        "odds": 3.1,
+        "stake": 250.0,
+        "sport": "soccer_belgium_first_div",
+        "time": "2026-12-20T18:15:00Z"
+    },
+    {
+        "id": "64b116b5d88e3f17b44ba062770b5fce",
+        "home": "Aris Thessaloniki",
+        "away": "AEK Athens",
+        "outcome": "Aris Thessaloniki",
+        "odds": 4.4,
+        "stake": 125.0,
+        "sport": "soccer_greece_super_league",
+        "time": "2026-12-20T17:30:00Z"
+    },
+    {
+        "id": "e88854a881046ceb9af7bb36f2aa019d",
+        "home": "Servette",
+        "away": "BSC Young Boys",
+        "outcome": "Servette",
+        "odds": 4.1,
+        "stake": 125.0,
+        "sport": "soccer_switzerland_superleague",
+        "time": "2026-12-20T15:30:00Z"
+    },
+    {
+        "id": "593bcd45094c3d311ec8ab0ce33ccd34",
+        "home": "FC Thun",
+        "away": "FC Sion",
+        "outcome": "FC Thun",
+        "odds": 3.55,
+        "stake": 125.0,
+        "sport": "soccer_switzerland_superleague",
+        "time": "2026-12-20T15:30:00Z"
+    },
+    {
+        "id": "cfcbdc102bed265806a56fe1ccb83684",
+        "home": "Derby County",
+        "away": "Lincoln City",
+        "outcome": "Derby County",
+        "odds": 2.54,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-19T15:00:00Z"
     }
 ]
