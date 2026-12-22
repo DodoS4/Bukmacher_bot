@@ -53096,5 +53096,44 @@
         "profit": -500.0,
         "status": "LOSS",
         "score": "0:3"
+    },
+    {
+        "id": "6c5e8b60a463205d64e3a5db96319c13",
+        "home": "Philadelphia Flyers",
+        "away": "Columbus Blue Jackets",
+        "outcome": "Columbus Blue Jackets",
+        "odds": 2.5,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-22T00:10:00Z",
+        "profit": 750.0,
+        "status": "WIN",
+        "score": "3:4"
+    },
+    {
+        "id": "5de6d12180d75fba9029f84a5651b836",
+        "home": "Florida Panthers",
+        "away": "St Louis Blues",
+        "outcome": "St Louis Blues",
+        "odds": 3.41,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-22T00:10:00Z",
+        "profit": 1205.0,
+        "status": "WIN",
+        "score": "5:7"
+    },
+    {
+        "id": "a4acec2883d676fc6147a7c30b805a95",
+        "home": "Vegas Golden Knights",
+        "away": "Carolina Hurricanes",
+        "outcome": "Vegas Golden Knights",
+        "odds": 3.25,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-22T03:10:00Z",
+        "profit": 1125.0,
+        "status": "WIN",
+        "score": "4:1"
     }
 ]
