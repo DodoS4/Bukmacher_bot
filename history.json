@@ -53057,5 +53057,44 @@
         "profit": -500.0,
         "status": "LOSS",
         "score": "4:3"
+    },
+    {
+        "id": "99bda48fd8bed04e7157ac15a1b50a9a",
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "outcome": "Aston Villa",
+        "odds": 3.65,
+        "stake": 125.0,
+        "sport": "soccer_epl",
+        "time": "2026-12-21T20:00:00Z",
+        "profit": 331.25,
+        "status": "WIN",
+        "score": "0:2"
+    },
+    {
+        "id": "757d17128db67ba3b3eb351149229ff8",
+        "home": "Athletic Bilbao",
+        "away": "Real Betis",
+        "outcome": "Real Betis",
+        "odds": 4.0,
+        "stake": 125.0,
+        "sport": "soccer_spain_la_liga",
+        "time": "2026-12-21T20:00:00Z",
+        "profit": -125.0,
+        "status": "LOSS",
+        "score": "2:1"
+    },
+    {
+        "id": "1aead05b4c098ea15084c4a9e2fd2ba0",
+        "home": "Toronto Maple Leafs",
+        "away": "Washington Capitals",
+        "outcome": "Toronto Maple Leafs",
+        "odds": 2.89,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-21T19:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "0:3"
     }
 ]
