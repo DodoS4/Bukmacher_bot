@@ -53278,5 +53278,18 @@
         "profit": -500.0,
         "status": "LOSS",
         "score": "2:5"
+    },
+    {
+        "id": "cfbfb43e7ffde821b9f5377284a52e5b",
+        "home": "Olympiakos Piraeus",
+        "away": "AEK Athens",
+        "outcome": "AEK Athens",
+        "odds": 4.4,
+        "stake": 125.0,
+        "sport": "soccer_greece_super_league",
+        "time": "2026-12-23T18:00:00Z",
+        "profit": -125.0,
+        "status": "LOSS",
+        "score": "1:1"
     }
 ]

@@ -14728,15 +14728,5 @@
         "stake": 250.0,
         "sport": "icehockey_ahl",
         "time": "2026-12-22T00:05:00Z"
-    },
-    {
-        "id": "cfbfb43e7ffde821b9f5377284a52e5b",
-        "home": "Olympiakos Piraeus",
-        "away": "AEK Athens",
-        "outcome": "AEK Athens",
-        "odds": 4.4,
-        "stake": 125.0,
-        "sport": "soccer_greece_super_league",
-        "time": "2026-12-23T18:00:00Z"
     }
 ]
