@@ -14728,5 +14728,45 @@
         "stake": 250.0,
         "sport": "icehockey_ahl",
         "time": "2026-12-22T00:05:00Z"
+    },
+    {
+        "id": "58c0905470427726e09c851b818a439b",
+        "home": "Bryn\u00e4s IF",
+        "away": "Timr\u00e5 IK",
+        "outcome": "Timr\u00e5 IK",
+        "odds": 4.4,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_hockey_league",
+        "time": "2026-12-26T14:15:00Z"
+    },
+    {
+        "id": "20cb06530cd3687ac37e12ce8cc78c98",
+        "home": "Malm\u00f6 Redhawks",
+        "away": "Link\u00f6ping HC",
+        "outcome": "Link\u00f6ping HC",
+        "odds": 3.84,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_hockey_league",
+        "time": "2026-12-26T14:15:00Z"
+    },
+    {
+        "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+        "home": "Aston Villa",
+        "away": "Leeds United",
+        "outcome": "Leeds United",
+        "odds": 3.55,
+        "stake": 125.0,
+        "sport": "soccer_epl",
+        "time": "2026-12-26T12:30:00Z"
+    },
+    {
+        "id": "4ef09d78018f0bcc1c0d7365760e00a8",
+        "home": "Sheffield United",
+        "away": "Middlesbrough",
+        "outcome": "Sheffield United",
+        "odds": 3.4,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T12:30:00Z"
     }
 ]
