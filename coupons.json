@@ -14768,5 +14768,175 @@
         "stake": 125.0,
         "sport": "soccer_efl_champ",
         "time": "2026-12-26T12:30:00Z"
+    },
+    {
+        "id": "94df4ed741685ade1a9171554eeca27c",
+        "home": "HV71",
+        "away": "R\u00f6gle BK",
+        "outcome": "R\u00f6gle BK",
+        "odds": 2.48,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_hockey_league",
+        "time": "2026-12-26T17:00:00Z"
+    },
+    {
+        "id": "54a12351c551a5d5ef1677bbefb36256",
+        "home": "\u00d6rebro HK",
+        "away": "V\u00e4xj\u00f6 Lakers",
+        "outcome": "V\u00e4xj\u00f6 Lakers",
+        "odds": 3.0,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_hockey_league",
+        "time": "2026-12-26T17:00:00Z"
+    },
+    {
+        "id": "02938fca4ef44d49d36216b75297340a",
+        "home": "KalPa",
+        "away": "HIFK",
+        "outcome": "KalPa",
+        "odds": 2.55,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "e4852a781bd8845fea3057387121e626",
+        "home": "Jokerit",
+        "away": "HPK",
+        "outcome": "HPK",
+        "odds": 2.65,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "4cd50403b1117a68ed4b58854b16bdbd",
+        "home": "K\u00e4rp\u00e4t",
+        "away": "JYP",
+        "outcome": "JYP",
+        "odds": 2.8,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "a8255a5c3dd94f52c732b6289c83f22e",
+        "home": "Jukurit",
+        "away": "SaiPa",
+        "outcome": "Jukurit",
+        "odds": 3.5,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "42cd1863daa4f9a08b5f476a2eb452b0",
+        "home": "Kiekko-Espoo",
+        "away": "Pelicans",
+        "outcome": "Kiekko-Espoo",
+        "odds": 2.25,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "87352c404f3f2771cc8a4adb91d57aa3",
+        "home": "Sport",
+        "away": "Lukko",
+        "outcome": "Sport",
+        "odds": 3.75,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "f391f734af5534f13ca4297328261bc7",
+        "home": "TPS",
+        "away": "\u00c4ss\u00e4t",
+        "outcome": "\u00c4ss\u00e4t",
+        "odds": 3.6,
+        "stake": 250.0,
+        "sport": "icehockey_liiga",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "dab619d702ceb4abce79a14fee590e95",
+        "home": "St Johnstone",
+        "away": "Aberdeen",
+        "outcome": "Aberdeen",
+        "odds": 2.94,
+        "stake": 325.0,
+        "sport": "soccer_spl",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "d78fc0486775a75ce53dc6facd551c6c",
+        "home": "Dundee FC",
+        "away": "St Mirren",
+        "outcome": "Dundee FC",
+        "odds": 2.62,
+        "stake": 325.0,
+        "sport": "soccer_spl",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "b5fe91f371cc1453077461d9f654e248",
+        "home": "Falkirk F.C.",
+        "away": "Dundee United",
+        "outcome": "Dundee United",
+        "odds": 2.6,
+        "stake": 325.0,
+        "sport": "soccer_spl",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "328eadc860cab9e8fb910ea92bc52281",
+        "home": "Blackburn Rovers",
+        "away": "Birmingham City",
+        "outcome": "Blackburn Rovers",
+        "odds": 3.75,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "8e5dc78d8cc905482fadfab96edc31c3",
+        "home": "Charlton Athletic",
+        "away": "Southampton",
+        "outcome": "Charlton Athletic",
+        "odds": 4.1,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "b5e0cc7b85ce8076bc34ed6def01a063",
+        "home": "Lincoln City",
+        "away": "West Bromwich Albion",
+        "outcome": "Lincoln City",
+        "odds": 4.4,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "d922f07d0e54f5fa9b184e49187b4d6d",
+        "home": "Portsmouth",
+        "away": "Watford",
+        "outcome": "Watford",
+        "odds": 4.3,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "3b30b37910c1a84cb509453cb81d898d",
+        "home": "Stoke City",
+        "away": "Wrexham AFC",
+        "outcome": "Wrexham AFC",
+        "odds": 3.8,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
     }
 ]
