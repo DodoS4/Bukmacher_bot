@@ -14938,5 +14938,135 @@
         "stake": 125.0,
         "sport": "soccer_efl_champ",
         "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "a8e5bf71e712f21d9f3973c9c69023aa",
+        "home": "Florida Panthers",
+        "away": "Tampa Bay Lightning",
+        "outcome": "Tampa Bay Lightning",
+        "odds": 2.75,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-26T23:00:00Z"
+    },
+    {
+        "id": "93c0f4b947b1a354841affcf8e99b8ae",
+        "home": "Boston Bruins",
+        "away": "New York Islanders",
+        "outcome": "New York Islanders",
+        "odds": 2.8,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T00:00:00Z"
+    },
+    {
+        "id": "70b95f3850ff4ba8618fb4864097e523",
+        "home": "Buffalo Sabres",
+        "away": "New Jersey Devils",
+        "outcome": "Buffalo Sabres",
+        "odds": 2.9,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T00:00:00Z"
+    },
+    {
+        "id": "62a4b244f1e462dd282a30f5a2bf255d",
+        "home": "Nashville Predators",
+        "away": "Detroit Red Wings",
+        "outcome": "Detroit Red Wings",
+        "odds": 3.1,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T00:00:00Z"
+    },
+    {
+        "id": "7188f7b47ab2edcafc4395f30da31e56",
+        "home": "Minnesota Wild",
+        "away": "Winnipeg Jets",
+        "outcome": "Winnipeg Jets",
+        "odds": 3.8,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T00:00:00Z"
+    },
+    {
+        "id": "9128196a21d38371bc9caae9e2b5c446",
+        "home": "Montr\u00e9al Canadiens",
+        "away": "Toronto Maple Leafs",
+        "outcome": "Toronto Maple Leafs",
+        "odds": 3.55,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T00:00:00Z"
+    },
+    {
+        "id": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
+        "home": "Washington Capitals",
+        "away": "Columbus Blue Jackets",
+        "outcome": "Columbus Blue Jackets",
+        "odds": 3.75,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T01:00:00Z"
+    },
+    {
+        "id": "20565efdaf22f0c9642cd9ff2475a188",
+        "home": "Calgary Flames",
+        "away": "Vancouver Canucks",
+        "outcome": "Vancouver Canucks",
+        "odds": 3.4,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T03:00:00Z"
+    },
+    {
+        "id": "cc30631327306a79d55eefb6e8533254",
+        "home": "Los Angeles Kings",
+        "away": "Utah Mammoth",
+        "outcome": "Los Angeles Kings",
+        "odds": 2.65,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T03:00:00Z"
+    },
+    {
+        "id": "5f1cdbe314b89155d9de7d41a4d30e41",
+        "home": "San Jose Sharks",
+        "away": "Vegas Golden Knights",
+        "outcome": "San Jose Sharks",
+        "odds": 3.2,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-27T03:00:00Z"
+    },
+    {
+        "id": "9d849e7610efc37c58743a017038c7d5",
+        "home": "V\u00e4ster\u00e5s IK",
+        "away": "IK Oskarshamn",
+        "outcome": "V\u00e4ster\u00e5s IK",
+        "odds": 3.25,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-27T14:00:00Z"
+    },
+    {
+        "id": "1d59e0972c2ae2beb23623669bfbe46b",
+        "home": "Nybro Vikings IF",
+        "away": "Visby/Roma HK",
+        "outcome": "Visby/Roma HK",
+        "odds": 4.01,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-27T14:00:00Z"
+    },
+    {
+        "id": "7293a091d976ef1067669bffde13cd7a",
+        "home": "Leuven",
+        "away": "Westerlo",
+        "outcome": "Westerlo",
+        "odds": 3.65,
+        "stake": 125.0,
+        "sport": "soccer_belgium_first_div",
+        "time": "2026-12-26T17:15:00Z"
     }
 ]
