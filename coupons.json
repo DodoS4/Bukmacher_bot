@@ -15068,5 +15068,135 @@
         "stake": 125.0,
         "sport": "soccer_belgium_first_div",
         "time": "2026-12-26T17:15:00Z"
+    },
+    {
+        "id": "d0ea34770fda79025f6af0e8ae82afc8",
+        "home": "AIK",
+        "away": "Leksands IF",
+        "outcome": "Leksands IF",
+        "odds": 3.3,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-27T17:00:00Z"
+    },
+    {
+        "id": "f4ae2d3d1d19405e6fbf5cf984c836da",
+        "home": "Mora IK",
+        "away": "BIK Karlskoga",
+        "outcome": "BIK Karlskoga",
+        "odds": 3.05,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-27T17:00:00Z"
+    },
+    {
+        "id": "c41e6498b3d38dcbb832fa904ceb9f3f",
+        "home": "Modo Hockey",
+        "away": "\u00d6stersunds IK",
+        "outcome": "\u00d6stersunds IK",
+        "odds": 3.9,
+        "stake": 500.0,
+        "sport": "icehockey_sweden_allsvenskan",
+        "time": "2026-12-27T17:00:00Z"
+    },
+    {
+        "id": "70491066544cee3245ddee8e9b9d9eac",
+        "home": "Toronto Marlies",
+        "away": "Belleville Senators",
+        "outcome": "Toronto Marlies",
+        "odds": 2.26,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T19:00:00Z"
+    },
+    {
+        "id": "9973806da9e4d0031643ea0fe6096a87",
+        "home": "Utica Comets",
+        "away": "Laval Rocket",
+        "outcome": "Utica Comets",
+        "odds": 2.4,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T20:00:00Z"
+    },
+    {
+        "id": "ff298c39fe0a2d14145e9d36c80361e8",
+        "home": "Lehigh Valley Phantoms",
+        "away": "Hartford Wolf Pack",
+        "outcome": "Lehigh Valley Phantoms",
+        "odds": 2.53,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T20:05:00Z"
+    },
+    {
+        "id": "1769e65c13991d4bed93db1f4407ddcc",
+        "home": "W-B/Scranton Penguins",
+        "away": "Hershey Bears",
+        "outcome": "Hershey Bears",
+        "odds": 2.39,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T20:05:00Z"
+    },
+    {
+        "id": "2b6b4ecff214b477a1426e8db89fb534",
+        "home": "Springfield Thunderbirds",
+        "away": "Providence Bruins",
+        "outcome": "Providence Bruins",
+        "odds": 2.24,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T20:05:00Z"
+    },
+    {
+        "id": "3798c73e6b31172694ab5bdb3966c81c",
+        "home": "Rochester Americans",
+        "away": "Syracuse Crunch",
+        "outcome": "Syracuse Crunch",
+        "odds": 3.26,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T20:05:00Z"
+    },
+    {
+        "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+        "home": "Fulham",
+        "away": "Brighton and Hove Albion",
+        "outcome": "Fulham",
+        "odds": 4.5,
+        "stake": 125.0,
+        "sport": "soccer_epl",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "054964c59ca26de663dc123ca3d6f0c5",
+        "home": "Santa Clara",
+        "away": "CF Estrela",
+        "outcome": "CF Estrela",
+        "odds": 4.2,
+        "stake": 125.0,
+        "sport": "soccer_portugal_primeira_liga",
+        "time": "2026-12-27T15:30:00Z"
+    },
+    {
+        "id": "006f403d9c9e9fa3b26adeff75ad3051",
+        "home": "Anderlecht",
+        "away": "Sint Truiden",
+        "outcome": "Sint Truiden",
+        "odds": 3.95,
+        "stake": 125.0,
+        "sport": "soccer_belgium_first_div",
+        "time": "2026-12-27T12:30:00Z"
+    },
+    {
+        "id": "314e3c225a7fd237280c9630b2cec9f2",
+        "home": "Cardiff City",
+        "away": "Millwall",
+        "outcome": "Millwall",
+        "odds": 3.35,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
     }
 ]
