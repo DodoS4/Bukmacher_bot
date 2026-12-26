@@ -15198,5 +15198,85 @@
         "stake": 125.0,
         "sport": "soccer_efl_champ",
         "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "ea4eb5b838304437e9bd6d60cc37f601",
+        "home": "Chicago Wolves",
+        "away": "Grand Rapids Griffins",
+        "outcome": "Chicago Wolves",
+        "odds": 2.8,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T21:00:00Z"
+    },
+    {
+        "id": "ab8e01abc9e10de0c71c722658c2cab0",
+        "home": "Rockford IceHogs",
+        "away": "Iowa Wild",
+        "outcome": "Rockford IceHogs",
+        "odds": 2.33,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T22:00:00Z"
+    },
+    {
+        "id": "0308eddbec02ce4748b0c47761de6fd7",
+        "home": "Coachella Valley Firebirds",
+        "away": "Ontario Reign",
+        "outcome": "Ontario Reign",
+        "odds": 2.61,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-27T23:00:00Z"
+    },
+    {
+        "id": "744173ff0fb961a8938d15ddf85eb03f",
+        "home": "San Diego Gulls",
+        "away": "Tucson Roadrunners",
+        "outcome": "Tucson Roadrunners",
+        "odds": 2.31,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-28T01:00:00Z"
+    },
+    {
+        "id": "b3a5d0180160660d6ff3ba141a5e4a99",
+        "home": "Bakersfield Condors",
+        "away": "San Jose Barracuda",
+        "outcome": "San Jose Barracuda",
+        "odds": 2.02,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2026-12-28T01:10:00Z"
+    },
+    {
+        "id": "ea74062cacb8d0c5b9267b578f2c63db",
+        "home": "Newcastle United",
+        "away": "Manchester City",
+        "outcome": "Newcastle United",
+        "odds": 3.78,
+        "stake": 125.0,
+        "sport": "soccer_epl",
+        "time": "2026-12-26T20:00:00Z"
+    },
+    {
+        "id": "dd34bd63af924d4ede1e47384bd8183d",
+        "home": "KV Kortrijk",
+        "away": "Cercle Brugge KSV",
+        "outcome": "Cercle Brugge KSV",
+        "odds": 2.7,
+        "stake": 125.0,
+        "sport": "soccer_belgium_first_div",
+        "time": "2026-12-26T15:00:00Z"
+    },
+    {
+        "id": "79dcbbbd67ed17ef1ca23339107867dc",
+        "home": "Preston North End",
+        "away": "Derby County",
+        "outcome": "Derby County",
+        "odds": 3.15,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2026-12-26T15:00:00Z"
     }
 ]
