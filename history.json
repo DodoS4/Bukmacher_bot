@@ -54006,5 +54006,83 @@
         "profit": -500.0,
         "status": "LOSS",
         "score": "4:3"
+    },
+    {
+        "id": "adacbf80f8e838205af348bb486af4ea",
+        "home": "Buffalo Sabres",
+        "away": "Detroit Red Wings",
+        "outcome": "Detroit Red Wings",
+        "odds": 2.95,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-29T00:10:00Z",
+        "profit": 975.0,
+        "status": "WIN",
+        "score": "2:6"
+    },
+    {
+        "id": "9bd3d6ead60b2da1986273290a6a5975",
+        "home": "Carolina Hurricanes",
+        "away": "Tampa Bay Lightning",
+        "outcome": "Tampa Bay Lightning",
+        "odds": 3.6,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-29T00:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "6:2"
+    },
+    {
+        "id": "48793bcb274ba526dc7fcec8f236566c",
+        "home": "Washington Capitals",
+        "away": "Edmonton Oilers",
+        "outcome": "Edmonton Oilers",
+        "odds": 3.05,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-29T00:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "4:2"
+    },
+    {
+        "id": "ddda2bd7af9441513bebe7d0814792ea",
+        "home": "Florida Panthers",
+        "away": "Nashville Predators",
+        "outcome": "Nashville Predators",
+        "odds": 3.35,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-29T00:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "3:2"
+    },
+    {
+        "id": "ef02c612fcf65755e297bc367ff2f1d4",
+        "home": "Winnipeg Jets",
+        "away": "San Jose Sharks",
+        "outcome": "San Jose Sharks",
+        "odds": 2.97,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-29T00:10:00Z",
+        "profit": 985.0,
+        "status": "WIN",
+        "score": "0:5"
+    },
+    {
+        "id": "2351c7f3eb58e0c620551c74f201849a",
+        "home": "Vancouver Canucks",
+        "away": "Los Angeles Kings",
+        "outcome": "Vancouver Canucks",
+        "odds": 4.3,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-29T02:40:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "2:3"
     }
 ]
