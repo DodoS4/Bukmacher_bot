@@ -54539,5 +54539,70 @@
         "profit": 324.0,
         "status": "WIN",
         "score": "1:0"
+    },
+    {
+        "id": "82accebb69088402498766087ab25628",
+        "home": "New York Islanders",
+        "away": "Washington Capitals",
+        "outcome": "New York Islanders",
+        "odds": 2.91,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-30T21:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "2:4"
+    },
+    {
+        "id": "07ccd6d514e65a8a31a3dd41323b6560",
+        "home": "Florida Panthers",
+        "away": "Buffalo Sabres",
+        "outcome": "Buffalo Sabres",
+        "odds": 3.3,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T00:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "4:3"
+    },
+    {
+        "id": "52c5f49ae1d74d56519ccc29c09e94ce",
+        "home": "Boston Bruins",
+        "away": "Edmonton Oilers",
+        "outcome": "Boston Bruins",
+        "odds": 2.85,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T00:40:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "1:4"
+    },
+    {
+        "id": "0b27e75fa01799a7ccb12fc471360ca3",
+        "home": "Vancouver Canucks",
+        "away": "Seattle Kraken",
+        "outcome": "Seattle Kraken",
+        "odds": 2.53,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T02:40:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "3:1"
+    },
+    {
+        "id": "a0fd3f9821500a51ecf57afc386f6547",
+        "home": "Los Angeles Kings",
+        "away": "Toronto Maple Leafs",
+        "outcome": "Toronto Maple Leafs",
+        "odds": 3.6,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T03:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "3:2"
     }
 ]
