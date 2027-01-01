@@ -54656,5 +54656,57 @@
         "profit": 1125.0,
         "status": "WIN",
         "score": "2:4"
+    },
+    {
+        "id": "3db4d9ab526996b32653b5a59ab623f0",
+        "home": "Millwall",
+        "away": "Wolverhampton Wanderers",
+        "outcome": "Wolverhampton Wanderers",
+        "odds": 2.16,
+        "stake": 125.0,
+        "sport": "soccer_efl_champ",
+        "time": "2027-01-01T12:30:00Z",
+        "profit": -125.0,
+        "status": "LOSS",
+        "score": "2:0"
+    },
+    {
+        "id": "91d9b5450820012394d4b3a0bd87590e",
+        "home": "Utah Mammoth",
+        "away": "Colorado Avalanche",
+        "outcome": "Utah Mammoth",
+        "odds": 2.74,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T23:10:00Z",
+        "profit": 870.0,
+        "status": "WIN",
+        "score": "2:1"
+    },
+    {
+        "id": "beeb3b029b1b138857f81fde05503439",
+        "home": "Calgary Flames",
+        "away": "Winnipeg Jets",
+        "outcome": "Calgary Flames",
+        "odds": 2.85,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-01T01:10:00Z",
+        "profit": 925.0,
+        "status": "WIN",
+        "score": "5:2"
+    },
+    {
+        "id": "a2c4b2d6dca9176a28784f7708b9082d",
+        "home": "Dallas Stars",
+        "away": "New York Rangers",
+        "outcome": "New York Rangers",
+        "odds": 3.2,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-01T02:10:00Z",
+        "profit": 1100.0,
+        "status": "WIN",
+        "score": "4:5"
     }
 ]
