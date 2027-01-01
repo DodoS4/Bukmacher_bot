@@ -54604,5 +54604,57 @@
         "profit": -500.0,
         "status": "LOSS",
         "score": "3:2"
+    },
+    {
+        "id": "b99000fb6de5782563a48e05c5a88e8c",
+        "home": "Columbus Blue Jackets",
+        "away": "Washington Capitals",
+        "outcome": "Columbus Blue Jackets",
+        "odds": 2.63,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T19:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "3:8"
+    },
+    {
+        "id": "302ea8c3354a7e856039f838aeeeaaf9",
+        "home": "Tampa Bay Lightning",
+        "away": "Montr\u00e9al Canadiens",
+        "outcome": "Montr\u00e9al Canadiens",
+        "odds": 2.65,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T19:10:00Z",
+        "profit": 825.0,
+        "status": "WIN",
+        "score": "1:4"
+    },
+    {
+        "id": "66a76c7f11627c9a53b23b6e705da200",
+        "home": "Ottawa Senators",
+        "away": "Pittsburgh Penguins",
+        "outcome": "Pittsburgh Penguins",
+        "odds": 3.65,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T19:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "6:3"
+    },
+    {
+        "id": "7f574a0b266a333e413928b1db45dea6",
+        "home": "Vegas Golden Knights",
+        "away": "St Louis Blues",
+        "outcome": "St Louis Blues",
+        "odds": 3.25,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2026-12-31T20:10:00Z",
+        "profit": 1125.0,
+        "status": "WIN",
+        "score": "2:4"
     }
 ]
