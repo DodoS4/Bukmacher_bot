@@ -15460,16 +15460,6 @@
         "time": "2027-01-02T15:00:00Z"
     },
     {
-        "id": "af77ba575e7ab544baf7f063b89d1d3c",
-        "home": "Cagliari",
-        "away": "Genoa",
-        "outcome": "Genoa",
-        "odds": 3.05,
-        "stake": 400.0,
-        "sport": "soccer_italy_serie_a",
-        "time": "2027-01-02T11:30:00Z"
-    },
-    {
         "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
         "home": "Fiorentina",
         "away": "Lazio",
@@ -15518,16 +15508,6 @@
         "stake": 400.0,
         "sport": "soccer_spl",
         "time": "2027-01-02T15:00:00Z"
-    },
-    {
-        "id": "ea45dd769f60f2e0e0770554f0f1d3fe",
-        "home": "Pittsburgh Penguins",
-        "away": "Minnesota Wild",
-        "outcome": "Pittsburgh Penguins",
-        "odds": 3.6,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2027-01-01T23:10:00Z"
     },
     {
         "id": "aecf41d537508a7a10f579bbba53dc03",
@@ -15968,5 +15948,65 @@
         "stake": 400.0,
         "sport": "soccer_france_ligue_one",
         "time": "2027-01-03T16:15:00Z"
+    },
+    {
+        "id": "3f64a46efdce498a89f53361c2f99d81",
+        "home": "Manitoba Moose",
+        "away": "Calgary Wranglers",
+        "outcome": "Calgary Wranglers",
+        "odds": 2.18,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": "bb01c2c6ff87f4f36dc8832a97c00870",
+        "home": "Utica Comets",
+        "away": "Syracuse Crunch",
+        "outcome": "Syracuse Crunch",
+        "odds": 3.25,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": "a78a603f000596363c537e80946fef69",
+        "home": "Springfield Thunderbirds",
+        "away": "W-B/Scranton Penguins",
+        "outcome": "Springfield Thunderbirds",
+        "odds": 2.63,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2027-01-03T20:05:00Z"
+    },
+    {
+        "id": "94a66de9342b23505fef732c902f796c",
+        "home": "Ontario Reign",
+        "away": "Coachella Valley Firebirds",
+        "outcome": "Ontario Reign",
+        "odds": 2.57,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2027-01-03T23:00:00Z"
+    },
+    {
+        "id": "daa2ab8e9d50aecedc9b8d880dba8b9c",
+        "home": "Bakersfield Condors",
+        "away": "Colorado Eagles",
+        "outcome": "Bakersfield Condors",
+        "odds": 2.94,
+        "stake": 250.0,
+        "sport": "icehockey_ahl",
+        "time": "2027-01-04T01:10:00Z"
+    },
+    {
+        "id": "6c6e37e9f543534624f7d133c221021f",
+        "home": "Celta Vigo",
+        "away": "Deportivo La Coru\u00f1a",
+        "outcome": "Deportivo La Coru\u00f1a",
+        "odds": 4.5,
+        "stake": 125.0,
+        "sport": "soccer_spain_la_liga",
+        "time": "2027-01-03T20:00:00Z"
     }
 ]

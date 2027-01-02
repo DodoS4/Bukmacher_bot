@@ -54838,5 +54838,31 @@
         "profit": 800.0,
         "status": "WIN",
         "score": "1:2"
+    },
+    {
+        "id": "af77ba575e7ab544baf7f063b89d1d3c",
+        "home": "Cagliari",
+        "away": "Genoa",
+        "outcome": "Genoa",
+        "odds": 3.05,
+        "stake": 400.0,
+        "sport": "soccer_italy_serie_a",
+        "time": "2027-01-02T11:30:00Z",
+        "profit": -400.0,
+        "status": "LOSS",
+        "score": "2:1"
+    },
+    {
+        "id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+        "home": "Pittsburgh Penguins",
+        "away": "Minnesota Wild",
+        "outcome": "Pittsburgh Penguins",
+        "odds": 3.6,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-01T23:10:00Z",
+        "profit": -500.0,
+        "status": "LOSS",
+        "score": "2:5"
     }
 ]
