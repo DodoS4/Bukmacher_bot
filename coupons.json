@@ -15340,46 +15340,6 @@
         "time": "2027-01-01T19:00:00Z"
     },
     {
-        "id": "9db614aa2f2d00917bc7e7b8f09b820c",
-        "home": "Derby County",
-        "away": "Blackburn Rovers",
-        "outcome": "Derby County",
-        "odds": 2.44,
-        "stake": 125.0,
-        "sport": "soccer_efl_champ",
-        "time": "2027-01-01T15:00:00Z"
-    },
-    {
-        "id": "876fa4d62384387aca6823494816dd84",
-        "home": "Watford",
-        "away": "Queens Park Rangers",
-        "outcome": "Queens Park Rangers",
-        "odds": 2.54,
-        "stake": 125.0,
-        "sport": "soccer_efl_champ",
-        "time": "2027-01-01T15:00:00Z"
-    },
-    {
-        "id": "1bc2adecf74f1d68e8e32c5d96fdba5b",
-        "home": "West Bromwich Albion",
-        "away": "Stoke City",
-        "outcome": "Stoke City",
-        "odds": 3.55,
-        "stake": 125.0,
-        "sport": "soccer_efl_champ",
-        "time": "2027-01-01T15:00:00Z"
-    },
-    {
-        "id": "034a89f890744ec2a0a8d455e3990c1f",
-        "home": "Burnley",
-        "away": "Sheffield United",
-        "outcome": "Burnley",
-        "odds": 3.35,
-        "stake": 125.0,
-        "sport": "soccer_efl_champ",
-        "time": "2027-01-01T17:30:00Z"
-    },
-    {
         "id": "cd1e3e070b2d3966aaaa41ff4f9c1a35",
         "home": "Djurg\u00e5rdens IF",
         "away": "Malm\u00f6 Redhawks",
@@ -15558,66 +15518,6 @@
         "stake": 400.0,
         "sport": "soccer_spl",
         "time": "2027-01-02T15:00:00Z"
-    },
-    {
-        "id": "f965485de2969e890fa437e73a1855f3",
-        "home": "Wrexham AFC",
-        "away": "Bolton Wanderers",
-        "outcome": "Bolton Wanderers",
-        "odds": 4.3,
-        "stake": 125.0,
-        "sport": "soccer_efl_champ",
-        "time": "2027-01-01T15:00:00Z"
-    },
-    {
-        "id": "5b81cd2df3e19c274d7ffdd0519c5c16",
-        "home": "Southampton",
-        "away": "Cardiff City",
-        "outcome": "Cardiff City",
-        "odds": 3.5,
-        "stake": 125.0,
-        "sport": "soccer_efl_champ",
-        "time": "2027-01-01T15:00:00Z"
-    },
-    {
-        "id": "f40f7bd395573df6789eb2a286f9ea4f",
-        "home": "Nashville Predators",
-        "away": "Florida Panthers",
-        "outcome": "Nashville Predators",
-        "odds": 2.85,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2027-01-01T19:10:00Z"
-    },
-    {
-        "id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
-        "home": "Chicago Blackhawks",
-        "away": "Boston Bruins",
-        "outcome": "Chicago Blackhawks",
-        "odds": 3.15,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2027-01-01T20:10:00Z"
-    },
-    {
-        "id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
-        "home": "Anaheim Ducks",
-        "away": "New Jersey Devils",
-        "outcome": "Anaheim Ducks",
-        "odds": 3.05,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2027-01-01T21:10:00Z"
-    },
-    {
-        "id": "641e60c8f48f57a221fc315cb5330534",
-        "home": "San Jose Sharks",
-        "away": "Philadelphia Flyers",
-        "outcome": "Philadelphia Flyers",
-        "odds": 2.6,
-        "stake": 500.0,
-        "sport": "icehockey_nhl",
-        "time": "2027-01-01T21:10:00Z"
     },
     {
         "id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -15928,5 +15828,145 @@
         "stake": 400.0,
         "sport": "soccer_spl",
         "time": "2027-01-03T14:30:00Z"
+    },
+    {
+        "id": "f81750414c506f0dc6e6ec76f3dfab21",
+        "home": "Florida Panthers",
+        "away": "Montr\u00e9al Canadiens",
+        "outcome": "Montr\u00e9al Canadiens",
+        "odds": 2.84,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-02T18:10:00Z"
+    },
+    {
+        "id": "24d63aab529a18d41b492f81eb361a90",
+        "home": "Detroit Red Wings",
+        "away": "Edmonton Oilers",
+        "outcome": "Detroit Red Wings",
+        "odds": 2.96,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-02T20:30:00Z"
+    },
+    {
+        "id": "d0823f42c8b448c7a08fa6fff2503b2d",
+        "home": "Columbus Blue Jackets",
+        "away": "Boston Bruins",
+        "outcome": "Boston Bruins",
+        "odds": 2.98,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": "8bc38d2280722e66aa67ba53bc6b13e9",
+        "home": "Tampa Bay Lightning",
+        "away": "Buffalo Sabres",
+        "outcome": "Buffalo Sabres",
+        "odds": 2.75,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": "4b2e229062df9b71c197c28867f0ff33",
+        "home": "Winnipeg Jets",
+        "away": "Calgary Flames",
+        "outcome": "Calgary Flames",
+        "odds": 3.25,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": "bd2c9e29b45e324e4a4a3acea72f0cfd",
+        "home": "Minnesota Wild",
+        "away": "St Louis Blues",
+        "outcome": "St Louis Blues",
+        "odds": 3.15,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": "523f3ed1bb7ca897f32188d5d0ac973f",
+        "home": "Washington Capitals",
+        "away": "Ottawa Senators",
+        "outcome": "Ottawa Senators",
+        "odds": 2.81,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": "06206fcfecee73decb99d12ea54803fa",
+        "home": "San Jose Sharks",
+        "away": "Toronto Maple Leafs",
+        "outcome": "Toronto Maple Leafs",
+        "odds": 2.27,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": "5a109fcbde347dd505fb86eb1949e97f",
+        "home": "Los Angeles Kings",
+        "away": "New Jersey Devils",
+        "outcome": "Los Angeles Kings",
+        "odds": 2.54,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T02:10:00Z"
+    },
+    {
+        "id": "6daa78500be74bdd05fb227e3f500bd8",
+        "home": "Vegas Golden Knights",
+        "away": "Colorado Avalanche",
+        "outcome": "Colorado Avalanche",
+        "odds": 2.35,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T03:10:00Z"
+    },
+    {
+        "id": "c236104d1a43d419aff99bb6c285ee57",
+        "home": "Seattle Kraken",
+        "away": "New York Islanders",
+        "outcome": "Seattle Kraken",
+        "odds": 2.81,
+        "stake": 500.0,
+        "sport": "icehockey_nhl",
+        "time": "2027-01-03T03:10:00Z"
+    },
+    {
+        "id": "b55726d50de69aed81b7f557d280e5fe",
+        "home": "Bologna",
+        "away": "Juventus",
+        "outcome": "Bologna",
+        "odds": 4.3,
+        "stake": 400.0,
+        "sport": "soccer_italy_serie_a",
+        "time": "2027-01-03T19:45:00Z"
+    },
+    {
+        "id": "53155e04237a95a51fdf43b877839d10",
+        "home": "Villarreal",
+        "away": "Sevilla",
+        "outcome": "Sevilla",
+        "odds": 4.1,
+        "stake": 125.0,
+        "sport": "soccer_spain_la_liga",
+        "time": "2027-01-03T13:00:00Z"
+    },
+    {
+        "id": "98c1ced08a0ac8a0b3456f9d863eaae4",
+        "home": "Lille",
+        "away": "Strasbourg",
+        "outcome": "Strasbourg",
+        "odds": 4.32,
+        "stake": 400.0,
+        "sport": "soccer_france_ligue_one",
+        "time": "2027-01-03T16:15:00Z"
     }
 ]
